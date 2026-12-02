@@ -73,6 +73,4 @@ npm run build:release
 
 ## 📄 License
 
-You may use, modify, and distribute the project's original code and documentation for noncommercial purposes. Keep the copyright notice and full license text when redistributing. Commercial use requires prior written permission from the copyright holder. [Noncommercial License](LICENSE)
-
-Third-party icons follow their own licenses. [Icon sources and notices](assets/button-icons/README.md)
+[Noncommercial License](LICENSE) · [Third-party icon licenses](assets/button-icons/README.md)
