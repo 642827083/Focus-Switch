@@ -73,4 +73,4 @@ The extension retains the `cn.marginnote.focus-next` identifier and its existing
 
 ## 📄 License
 
-[Noncommercial License](LICENSE) © 2026 [Joe233333](https://github.com/642827083)
+[Noncommercial License](LICENSE) © 2026 [Joe233333](https://github.com/642827083).
