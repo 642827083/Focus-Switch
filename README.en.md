@@ -34,15 +34,13 @@
 
 ## 🧭 Quick reference
 
-The Chinese labels match the controls in the extension.
-
 | To do this | Use these controls |
 | --- | --- |
-| **Start navigating cards** | Double-click a mind-map card to focus it, then use **上一张** (Previous) or **下一张** (Next). You can keep moving once the card is in focus. |
-| **Navigate across the whole map** | In **卡片切换** (Card Navigation), set **切换范围** (Scope) to **整张脑图** (Whole Mind Map). Forward follows depth-first preorder in the current map. Backward follows the reverse order. |
-| **Group buttons in one toolbar** | In **外观与排列** (Appearance and Layout), choose **集中** (Grouped), then select vertical or horizontal. Drag a button or any gap in the toolbar to move the group. |
-| **Show study progress** | Turn on **做题进度** (Study Progress) under **显示按钮** (Visible Buttons). Select the ring to see your position and the sibling count. |
-| **Open a source question or an AI workflow** | Turn on **查看原题** (Open Original Question) or **问 AI** (Ask AI) under **显示按钮** (Visible Buttons). Select a question card and use the floating button. Ask AI also offers AI Bridge workflows for ordinary cards. |
+| **Start navigating cards** | Double-click a mind-map card to focus it, then use **Previous** or **Next**. You can keep moving once the card is in focus. |
+| **Navigate across the whole map** | In **Card Navigation**, set **Scope** to **Whole Mind Map**. Forward follows depth-first preorder in the current map. Backward follows the reverse order. |
+| **Group buttons in one toolbar** | In **Appearance and Layout**, choose **Grouped**, then select vertical or horizontal. Drag a button or any gap in the toolbar to move the group. |
+| **Show study progress** | Turn on **Study Progress** under **Visible Buttons**. Select the ring to see your position and the sibling count. |
+| **Open a source question or an AI workflow** | Turn on **Open Original Question** or **Ask AI** under **Visible Buttons**. Select a question card and use the floating button. Ask AI also offers AI Bridge workflows for ordinary cards. |
 
 ## ⚙️ Compatibility and limitations
 
@@ -75,4 +73,4 @@ The extension retains the `cn.marginnote.focus-next` identifier and its existing
 
 ## 📄 License
 
-[Noncommercial License](LICENSE) · [Third-party icon licenses](assets/button-icons/README.md)
+[Noncommercial License](LICENSE) © 2026 Joe233333
