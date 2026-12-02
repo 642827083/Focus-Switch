@@ -73,4 +73,4 @@ npm run build:release
 
 ## 📄 许可
 
-[非商业许可](LICENSE) © 2026 乔木Joe
+[非商业许可](LICENSE) © 2026 [乔木Joe](https://github.com/642827083)
